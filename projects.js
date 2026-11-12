@@ -57,6 +57,33 @@ const projects = [
     ]
   },
   {
+  "title": "Dayward — Klaviyo Email Marketing & Automation",
+  "type": "marketing",
+  "meta": "Self-directed practice project · Klaviyo · November 2026",
+  "summary": "A two-email welcome flow, product campaign, subject line A/B test setup, subscriber segmentation, and UTM tracking for a fictional bag brand.",
+  "tags": [
+    "Klaviyo",
+    "Email marketing",
+    "A/B test setup"
+  ],
+  "color": "#eee0d1",
+  "image": "assets/klaviyo/campaign.jpg",
+  "link": {
+    "href": "klaviyo.html",
+    "label": "View Klaviyo case study ↗"
+  },
+  "sections": [
+    [
+      "My work",
+      "Customized email templates, edited copy, configured a two-day welcome sequence, and built a subscriber segment."
+    ],
+    [
+      "Scope",
+      "Draft-only practice project. No campaign was sent, no A/B winner was measured, and no live performance results were collected."
+    ]
+  ]
+},
+  {
     "title": "Digital Marketing Simternship",
     "type": "marketing",
     "meta": "Academic simulation · Stukent · Fall 2026",
