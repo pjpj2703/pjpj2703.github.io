@@ -1,7 +1,6 @@
 // Edit project titles, descriptions, order, images, and sections here.
 const projects = [
-{"title": "Outdoors For Less — SEO Content & WordPress", "type": "marketing", "meta": "MKT 3360 · Academic team project · Fall 2026", "summary": "Five product-related blog posts, on-page SEO, and a connected WordPress blog experience for an outdoor retailer course project.", "tags": ["WordPress", "SureRank", "SEO content", "Customer journey"], "color": "#e6ebde", "image": "assets/ofl/blog-page.png", "link": {"href": "outdoors-for-less.html", "label": "View Outdoors For Less case study"}, "sections": [["My individual contribution", "Created and published five articles, built the Blog page and homepage Latest Articles section, and created and delivered the content-focused presentation. Other website sections were completed by teammates."], ["Scope & evidence", "Screenshots document publishing, SEO settings and content integration. AI assisted keyword planning; no measured traffic, ranking or conversion improvement is claimed."]]},
-  {
+{
     "title": "SEO & Web Analytics Student Worker",
     "type": "marketing",
     "meta": "University of Nebraska at Omaha · Work experience · Oct–Dec 2025",
@@ -30,6 +29,7 @@ const projects = [
     "image": "assets/uno-campus.png",
     "brand": true
   },
+{"title": "Outdoors For Less — SEO Content & WordPress", "type": "marketing", "meta": "MKT 3360 · Academic team project · Fall 2026", "summary": "Five product-related blog posts, on-page SEO, and a connected WordPress blog experience for an outdoor retailer course project.", "tags": ["WordPress", "SureRank", "SEO content", "Customer journey"], "color": "#e6ebde", "image": "assets/ofl/blog-page.png", "link": {"href": "outdoors-for-less.html", "label": "View Outdoors For Less case study"}, "sections": [["My individual contribution", "Created and published five articles, built the Blog page and homepage Latest Articles section, and created and delivered the content-focused presentation. Other website sections were completed by teammates."], ["Scope & evidence", "Screenshots document publishing, SEO settings and content integration. AI assisted keyword planning; no measured traffic, ranking or conversion improvement is claimed."]]},
   {
     "title": "Dayward — Squarespace E-commerce & SEO",
     "type": "marketing",
