@@ -1,5 +1,6 @@
 // Edit project titles, descriptions, order, images, and sections here.
 const projects = [
+{"title": "Outdoors For Less — SEO Content & WordPress", "type": "marketing", "meta": "MKT 3360 · Academic team project · Fall 2026", "summary": "Five product-related blog posts, on-page SEO, and a connected WordPress blog experience for an outdoor retailer course project.", "tags": ["WordPress", "SureRank", "SEO content", "Customer journey"], "color": "#e6ebde", "image": "assets/ofl/blog-page.png", "link": {"href": "outdoors-for-less.html", "label": "View Outdoors For Less case study"}, "sections": [["My individual contribution", "Created and published five articles, built the Blog page and homepage Latest Articles section, and created and delivered the content-focused presentation. Other website sections were completed by teammates."], ["Scope & evidence", "Screenshots document publishing, SEO settings and content integration. AI assisted keyword planning; no measured traffic, ranking or conversion improvement is claimed."]]},
   {
     "title": "SEO & Web Analytics Student Worker",
     "type": "marketing",
@@ -15,11 +16,11 @@ const projects = [
     "sections": [
       [
         "Overview & my role",
-        "As an SEO & Web Analytics Student Worker at UNO’s College of Business Administration, I supported website analysis, reporting, and content updates."
+        "As an SEO & Web Analytics Student Worker at UNO’s College of Business Administration, I analyzed website performance and prepared reports. I also received Cascade CMS training."
       ],
       [
         "Process & decisions",
-        "Reviewed traffic sources, top pages, engagement, and audience patterns. Used GA4 Explore to examine user paths and application funnels, and supported content updates in Cascade CMS with attention to SEO, accessibility, and usability."
+        "Reviewed traffic sources, top pages, engagement, and audience patterns. Used GA4 Explore to examine user paths and application funnels, and received Cascade CMS training; live content updates were handled by staff with higher-level access."
       ],
       [
         "Outputs & evidence",
