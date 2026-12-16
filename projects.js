@@ -57,6 +57,62 @@ const projects = [
     ]
   ]
 },
+{
+  "title": "Customer Segmentation for Retention Strategy",
+  "type": "marketing",
+  "meta": "BSAD 8396 · Marketing Analytics · Individual project · Fall 2026",
+  "summary": "Analyzing telecom churn patterns and three customer segments to prioritize retention strategies.",
+  "tags": [
+    "Customer retention",
+    "SPSS",
+    "Logistic regression",
+    "Segmentation"
+  ],
+  "color": "#e6ebde",
+  "image": "assets/telecom/tenure-contract.png",
+  "link": {
+    "href": "telecom-retention.html",
+    "label": "View analytics case study"
+  },
+  "sections": [
+    [
+      "My work",
+      "Individual analysis presented with original statistical outputs, visualizations, findings, and managerial implications."
+    ],
+    [
+      "Scope",
+      "Historical observational data. Proposed recommendations, with no measured campaign or business uplift."
+    ]
+  ]
+},
+{
+  "title": "Customer Review Analysis for Product Experience",
+  "type": "marketing",
+  "meta": "BSAD 8396 · Marketing Analytics · Individual project · Fall 2026",
+  "summary": "Screening clothing products and review themes to identify product information and experience improvement opportunities.",
+  "tags": [
+    "Consumer insights",
+    "Product experience",
+    "SPSS",
+    "Review analysis"
+  ],
+  "color": "#e6ebde",
+  "image": "assets/reviews/product-screen.png",
+  "link": {
+    "href": "clothing-review-analysis.html",
+    "label": "View analytics case study"
+  },
+  "sections": [
+    [
+      "My work",
+      "Individual analysis presented with original statistical outputs, visualizations, findings, and managerial implications."
+    ],
+    [
+      "Scope",
+      "Historical observational data. Proposed recommendations, with no measured campaign or business uplift."
+    ]
+  ]
+},
 {"title": "Outdoors For Less — SEO Content & WordPress", "type": "marketing", "meta": "MKT 3360 · Academic team project · Fall 2026", "summary": "Five product-related blog posts, on-page SEO, and a connected WordPress blog experience for an outdoor retailer course project.", "tags": ["WordPress", "SureRank", "SEO content", "Customer journey"], "color": "#e6ebde", "image": "assets/ofl/blog-page.png", "link": {"href": "outdoors-for-less.html", "label": "View Outdoors For Less case study"}, "sections": [["My individual contribution", "Created and published five articles, built the Blog page and homepage Latest Articles section, and created and delivered the content-focused presentation. Other website sections were completed by teammates."], ["Scope & evidence", "Screenshots document publishing, SEO settings and content integration. AI assisted keyword planning; no measured traffic, ranking or conversion improvement is claimed."]]},
   {
     "title": "Dayward — Squarespace E-commerce & SEO",
