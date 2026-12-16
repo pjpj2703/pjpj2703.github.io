@@ -32,7 +32,7 @@ const projects = [
 {
   "title": "Customer Purchase Analysis for Retention Marketing",
   "type": "marketing",
-  "meta": "ISQA 4010 · Academic team project · Fall 2026",
+  "meta": "ISQA 4010 · Business Intelligence · Academic team project · Fall 2026",
   "summary": "Exploring repeat purchases and market differences to inform a follow-up email recommendation, using 392,692 valid purchase line items from 4,338 customers.",
   "tags": [
     "Customer analytics",
