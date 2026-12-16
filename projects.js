@@ -29,6 +29,34 @@ const projects = [
     "image": "assets/uno-campus.png",
     "brand": true
   },
+{
+  "title": "Customer Purchase Analysis for Retention Marketing",
+  "type": "marketing",
+  "meta": "ISQA 4010 · Academic team project · Fall 2026",
+  "summary": "Exploring repeat purchases and market differences to inform a follow-up email recommendation, using 392,692 valid purchase line items from 4,338 customers.",
+  "tags": [
+    "Customer analytics",
+    "Retention marketing",
+    "Kaggle",
+    "Data validation"
+  ],
+  "color": "#e6ebde",
+  "image": "assets/retention/purchase-value.png",
+  "link": {
+    "href": "customer-retention.html",
+    "label": "View customer analytics case study"
+  },
+  "sections": [
+    [
+      "My contribution",
+      "Selected the dataset, reviewed data quality, created and updated the ERD, produced country-level charts in Kaggle, performed additional validation, and contributed to recommendations."
+    ],
+    [
+      "Team outcomes & scope",
+      "13 checks passed in the team analysis. ChatGPT generated the Python code. Email recommendations were proposed; no campaign uplift was measured."
+    ]
+  ]
+},
 {"title": "Outdoors For Less — SEO Content & WordPress", "type": "marketing", "meta": "MKT 3360 · Academic team project · Fall 2026", "summary": "Five product-related blog posts, on-page SEO, and a connected WordPress blog experience for an outdoor retailer course project.", "tags": ["WordPress", "SureRank", "SEO content", "Customer journey"], "color": "#e6ebde", "image": "assets/ofl/blog-page.png", "link": {"href": "outdoors-for-less.html", "label": "View Outdoors For Less case study"}, "sections": [["My individual contribution", "Created and published five articles, built the Blog page and homepage Latest Articles section, and created and delivered the content-focused presentation. Other website sections were completed by teammates."], ["Scope & evidence", "Screenshots document publishing, SEO settings and content integration. AI assisted keyword planning; no measured traffic, ranking or conversion improvement is claimed."]]},
   {
     "title": "Dayward — Squarespace E-commerce & SEO",
